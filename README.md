@@ -1,8 +1,5 @@
 # 💳 Credit Card Fraud Detection
 
-> **Weintern Data Science Internship — Week 3 Task**  
-> Machine Learning Models & Predictive Analytics
-
 A complete machine learning pipeline to detect fraudulent credit card transactions using classification models, SMOTE oversampling, and comprehensive evaluation metrics.
 
 ---
