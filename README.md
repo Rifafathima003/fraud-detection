@@ -153,15 +153,6 @@ The script automatically generates a 9-panel figure including:
 
 ---
 
-## 📝 Internship Context
-
-**Organization:** Weintern  
-**Program:** Data Science Internship  
-**Week:** 3 — Machine Learning Models & Predictive Analytics  
-**Task:** Credit Card Fraud Detection  
-
----
-
 ## 📄 License
 
 This project is open-source and available under the [MIT License](LICENSE).
